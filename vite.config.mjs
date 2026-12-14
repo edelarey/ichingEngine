@@ -14,7 +14,7 @@ export default defineConfig({
     preprocessorOptions: {
       scss: {
         // Was css.loaderOptions.sass.additionalData in vue.config.js
-        additionalData: '@import "@/assets/scss/app.scss";',
+        additionalData: '@use "@/assets/scss/app.scss";',
       },
     },
   },
