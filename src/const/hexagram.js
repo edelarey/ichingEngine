@@ -16,6 +16,7 @@ description = "Usage: The PRIMARY naming of the hexagrams as enumerations and th
 			+ " - If a name consists of two words, an underscore separates the words.")
  */
 import bagua from '@/const/bagua';
+import _ from 'lodash';
 
 const hexagram = {
     kūn: {

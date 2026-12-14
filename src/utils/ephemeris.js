@@ -6,22 +6,22 @@
 import { DateTime } from 'luxon';
 import { norm360 } from '@/const/vedic';
 
-const julian = require('astronomia/julian');
-const planetposition = require('astronomia/planetposition');
-const solar = require('astronomia/solar');
-const moonposition = require('astronomia/moonposition');
-const sidereal = require('astronomia/sidereal');
-const nutation = require('astronomia/nutation');
-const base = require('astronomia/base');
-const pluto = require('astronomia/pluto');
-const vsopEarth = require('astronomia/data/vsop87Bearth');
-const vsopMercury = require('astronomia/data/vsop87Bmercury');
-const vsopVenus = require('astronomia/data/vsop87Bvenus');
-const vsopMars = require('astronomia/data/vsop87Bmars');
-const vsopJupiter = require('astronomia/data/vsop87Bjupiter');
-const vsopSaturn = require('astronomia/data/vsop87Bsaturn');
-const vsopUranus = require('astronomia/data/vsop87Buranus');
-const vsopNeptune = require('astronomia/data/vsop87Bneptune');
+import * as julian from 'astronomia/julian';
+import * as planetposition from 'astronomia/planetposition';
+import * as solar from 'astronomia/solar';
+import * as moonposition from 'astronomia/moonposition';
+import * as sidereal from 'astronomia/sidereal';
+import * as nutation from 'astronomia/nutation';
+import * as base from 'astronomia/base';
+import * as pluto from 'astronomia/pluto';
+import * as vsopEarth from 'astronomia/data/vsop87Bearth';
+import * as vsopMercury from 'astronomia/data/vsop87Bmercury';
+import * as vsopVenus from 'astronomia/data/vsop87Bvenus';
+import * as vsopMars from 'astronomia/data/vsop87Bmars';
+import * as vsopJupiter from 'astronomia/data/vsop87Bjupiter';
+import * as vsopSaturn from 'astronomia/data/vsop87Bsaturn';
+import * as vsopUranus from 'astronomia/data/vsop87Buranus';
+import * as vsopNeptune from 'astronomia/data/vsop87Bneptune';
 
 function unwrap(mod) {
   if (!mod) return mod;

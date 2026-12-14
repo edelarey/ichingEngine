@@ -4,7 +4,7 @@ import App from './App.vue';
 import router from './router';
 import VueGoodTablePlugin from 'vue-good-table-next';
 import piniaPluginPersistedstate from 'pinia-plugin-persistedstate';
-import { createHead } from '@vueuse/head';
+import { createHead } from '@unhead/vue/client';
 
 // Import Bootstrap CSS and JS
 import 'bootstrap/dist/css/bootstrap.min.css';

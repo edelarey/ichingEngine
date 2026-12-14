@@ -251,7 +251,7 @@
 <script>
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
-import { useHead } from '@vueuse/head';
+import { useHead } from '@unhead/vue';
 import { Analytics } from '@vercel/analytics/vue';
 import { headTags } from '@/const/seo';
 
