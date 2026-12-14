@@ -137,7 +137,7 @@
 <script>
 import { computed } from 'vue';
 import { useRoute } from 'vue-router';
-import { useHead } from '@vueuse/head';
+import { useHead } from '@unhead/vue';
 import bagua from '@/const/bagua';
 
 export default {

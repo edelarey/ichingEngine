@@ -1,4 +1,4 @@
-import { useHead } from '@vueuse/head';
+import { useHead } from '@unhead/vue';
 import { useRoute } from 'vue-router';
 import { SITE_NAME, SITE_TITLE, pageSeo } from '@/const/seo';
 

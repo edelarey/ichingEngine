@@ -89,13 +89,14 @@ import { computed, ref } from 'vue';
 import { usePageTitle } from '@/composables/usePageTitle';
 import hexagramLibrary from '@/const/hexagram';
 import LiveHexagramCaster from '@/components/LiveHexagramCaster.vue';
+import ichingGif from '@/assets/iching.gif';
 
 export default {
   name: 'Home',
   components: { LiveHexagramCaster },
   setup() {
     usePageTitle('Home');
-    const gifUrl = ref(require('@/assets/iching.gif'));
+    const gifUrl = ref(ichingGif);
     const paused = ref(
       typeof window !== 'undefined'
         && window.matchMedia

@@ -18,7 +18,7 @@
 			description = "Colors associated with Trigrams"
  */
 
-const Color = require("color");
+import Color from "color";
 import yao from '@/const/yao';
 
 const element = {
@@ -566,4 +566,4 @@ export default
     sequence_Gua_NewFamilyOrder_LightSpectrum_TraversalOrder,
     sequence_Gua_NewFamilyOrder_PaintSpectrum_TraversalOrder,
 
-}
+}

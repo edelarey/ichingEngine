@@ -1,11 +1,11 @@
-const { DateTime } = require('luxon');
-const SunCalc = require('suncalc');
+import { DateTime } from 'luxon';
+import SunCalc from 'suncalc';
 // import { name } from 'vue-slide-bar';
 import bagua from '../const/bagua';
 import hexagram from './hexagram';
 import yao from './yao';
 import _ from 'lodash';
-const Color = require("color");
+import Color from "color";
 
 /** Structure to represent gender */
 const Gender = {
@@ -4853,4 +4853,4 @@ export default {
   calculateCompatibilityByYear: IChingConsultation.calculateCompatibilityByYear,  
   Gender,  
   elementRelationships,
-}
+}

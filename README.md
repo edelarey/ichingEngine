@@ -18,7 +18,7 @@ npm install
 npm run serve
 ```
 
-Runs at `http://localhost:8080/`. Production: `npm run build`. Fixture checks: `npm test`.
+Runs at `http://localhost:8080/` (`npm run dev` also works). Production: `npm run build` (outputs `dist/`); preview it with `npm run preview`. Fixture checks: `npm test`.
 
 ## Routes
 
@@ -57,9 +57,9 @@ Public site: `https://iching-engine.vercel.app/`.
 
 Google and social crawlers read:
 
-- **Title and description** per route: `src/const/seo.js` (applied in `src/App.vue`). The HTML fallback for the homepage is `public/index.html`.
+- **Title and description** per route: `src/const/seo.js` (applied in `src/App.vue`). The HTML fallback for the homepage is `index.html` (project root, used by Vite).
 - **Open Graph / Twitter** tags and `/og.png` for link previews.
-- **JSON-LD** (`WebSite` + `WebApplication`) in `public/index.html` and on each client-rendered route.
+- **JSON-LD** (`WebSite` + `WebApplication`) in `index.html` and on each client-rendered route.
 - **Sitemap:** `public/sitemap.xml` (listed from `public/robots.txt`).
 - **Google Search Console** file: `public/googleaf0181f89a0f0106.html` (do not edit; it is a verification token).
 
